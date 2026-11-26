@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Devlog público do desenvolvimento da plataforma open-source TermiAPILabs.">
+    <meta name="theme-color" content="#0c1426">
+    <title>TermiAPILabs — Devlog</title>
+    <link rel="icon" href="./assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="./assets/favicon.png">
+    <link rel="apple-touch-icon" href="./assets/favicon.png">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <canvas id="stars" aria-hidden="true"></canvas>
+        <nav class="topbar container" aria-label="Navegação principal">
+            <a class="brand" href="#top" aria-label="TermiAPILabs, voltar ao início">
+                <img src="./assets/logo.png" alt="Logotipo TermiAPILabs">
+                <span>TermiAPILabs <b>— Devlog</b></span>
+            </a>
+            <div class="header-actions">
+                <a class="github-link" href="https://github.com/TermiApisLabs" target="_blank"
+                    rel="noopener noreferrer">GitHub da organização <span aria-hidden="true">↗</span></a>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Alternar tema"
+                    title="Alternar tema">
+                    <span id="theme-icon" aria-hidden="true">☀</span>
+                </button>
+            </div>
+        </nav>
+
+        <section id="top" class="hero container">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> Diário técnico público</p>
+                <h1>Evolução da plataforma<br><span>TermiAPILabs</span></h1>
+                <p class="subtitle">Acompanhe decisões de arquitetura, entregas e aprendizados da plataforma open-source
+                    para documentação e teste de endpoints de APIs.</p>
+                <div class="badges" aria-label="Status das fases">
+                    <span class="badge"><small>BETA 1</small><strong>Em andamento</strong></span>
+                    <span class="badge muted"><small>BETA 2</small><strong>Planejada</strong></span>
+                    <span class="badge license"><small>Licença</small><strong>MIT</strong></span>
+                </div>
+            </div>
+            <div class="hero-mark" aria-hidden="true">
+                <img src="./assets/logo.png" alt="">
+            </div>
+        </section>
+    </header>
+
+    <main class="container main-content">
+        <section class="controls" aria-label="Filtros do devlog">
+            <div class="search-wrap">
+                <label for="search">Buscar atualização</label>
+                <div class="search-box">
+                    <span aria-hidden="true">⌕</span>
+                    <input id="search" type="search" placeholder="Título, resumo ou conteúdo..." autocomplete="off">
+                </div>
+            </div>
+            <div class="select-wrap">
+                <label for="phase-filter">Fase</label>
+                <select id="phase-filter">
+                    <option value="Todas">Todas</option>
+                    <option value="BETA 1">BETA 1</option>
+                    <option value="BETA 2">BETA 2</option>
+                </select>
+            </div>
+            <div class="select-wrap">
+                <label for="category-filter">Categoria</label>
+                <select id="category-filter">
+                    <option value="Todas">Todas</option>
+                </select>
+            </div>
+            <div class="update-count" aria-live="polite">
+                <strong id="post-count">0</strong>
+                <span>atualizações</span>
+            </div>
+        </section>
+
+        <section id="timeline" class="timeline" aria-label="Atualizações do desenvolvimento"></section>
+        <p id="empty-state" class="empty-state" hidden>Nenhuma atualização encontrada para estes filtros.</p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>TermiAPILabs · Plataforma open-source para APIs</p>
+            <nav aria-label="Links do rodapé">
+                <a href="https://github.com/TermiApisLabs" target="_blank" rel="noopener noreferrer">Organização no
+                    GitHub</a>
+                <a href="https://opensource.org/license/mit" target="_blank" rel="noopener noreferrer">Licença MIT</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="./data/posts.js"></script>
+    <script src="./app.js"></script>
+</body>
+
+</html>
